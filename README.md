@@ -1,6 +1,6 @@
 # METI
 
-Evidence-led consulting assessment and development MVP. The candidate interface is in `frontend/`; the Express API and SQLite data layer are in `backend/`. Root scripts run both sides together. Requires Node.js 22.5 or newer.
+Evidence-led consulting assessment and development MVP. The candidate interface is in `frontend/`; the Express API and SQLite data layer are in `backend/`. Root scripts run both sides together. Requires Node.js 22.12 or newer.
 
 ## Run locally
 
