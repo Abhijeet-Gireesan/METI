@@ -1,0 +1,10 @@
+{
+  "files.exclude": {
+    "**/node_modules": true,
+    ".npmcache": true,
+    "**/dist": true,
+    "meti.sqlite": true,
+    "outputs": true,
+    "work": true
+  }
+}
